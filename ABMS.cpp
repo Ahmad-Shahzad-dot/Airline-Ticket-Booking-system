@@ -1,5 +1,4 @@
 #include <iostream>
-#include <string>
 using namespace std;
 
 int main()
@@ -12,7 +11,7 @@ int main()
     // menu
     do
     {
-        cout << "\n======== Skyline Airline Booking System ========" << endl;
+        cout << "======== Skyline Airline Booking System ========" << endl;
         cout << "1. View Available Flight" << endl;
         cout << "2. Book a Flight" << endl;
         cout << "3. Booking Detail" << endl;
@@ -66,7 +65,7 @@ int main()
                         price = 65000;
                         if (tick > 3)
                         {
-                            disc = (price * tick) * 0.30;
+                            disc = (price ) * 0.30;
                             fam = (price * tick) - disc;
                         }
                         else
@@ -106,7 +105,7 @@ int main()
                         price = 85000;
                         if (tick > 3)
                         {
-                            disc = (price * tick) * 0.30;
+                            disc = (price ) * 0.30;
                             fam = (price * tick) - disc;
                         }
                         else
@@ -167,7 +166,7 @@ int main()
                         price = 15000;
                         if (tick > 3)
                         {
-                            disc = (price * tick) * 0.30;
+                            disc = (price ) * 0.30;
                             fam = (price * tick) - disc;
                         }
                         else
@@ -207,7 +206,7 @@ int main()
                         price = 8000;
                         if (tick > 3)
                         {
-                            disc = (price * tick) * 0.30;
+                            disc = (price ) * 0.30;
                             fam = (price * tick) - disc;
                         }
                         else
@@ -247,7 +246,7 @@ int main()
                         price = 12000;
                         if (tick > 3)
                         {
-                            disc = (price * tick) * 0.30;
+                            disc = (price ) * 0.30;
                             fam = (price * tick) - disc;
                         }
                         else
